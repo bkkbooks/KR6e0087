@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR6e0087/CBETA/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: T_0598b16}
+  - {type: line-break, offset: 0, content: '', id: T_0598b17}
+  - {type: line-break, offset: 0, content: '', id: T_0598b18}
+  - {type: line-break, offset: 0, content: '', id: T_0598b19}
+  body: []
+  back: []
+hash: sha256:b7c0ee335f9f437b8b1b00f9f33b7b75e356f2a647128a3ac602a92cfd10cf2d

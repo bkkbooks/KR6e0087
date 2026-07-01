@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR6e0087/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: T_0598b16}
+  - {type: line-break, offset: 0, content: '', id: T_0598b17}
+  - {type: line-break, offset: 0, content: '', id: T_0598b18}
+  - {type: line-break, offset: 0, content: '', id: T_0598b19}
+  body: []
+  back: []
+hash: sha256:56d6c1243bdf194d2440d877e0de5c197f9c55b9af7241c3e43992e7ba9e1a1d

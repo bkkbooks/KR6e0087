@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6e0087/v1
+canonical_location: https://kanripo.org/bkk/KR6e0087/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴經問答
+  identifiers:
+    alt_id:
+    - T45n1873
+  tags:
+    kr-categories: KR6e
+    auth-cat: T45
+    tls-regions: reg002
+    tls-internal:
+    - swl
+    - tr-en
+    - tr-ko
+  source:
+    repository: tls-texts
+    path: data/tls/KR6e0087.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0087_000.yaml, hash: 'sha256:90ff2e3672e7cdfecde52cb9a00bc39a12c0b4387b578611febb542b7f8eae24'}
+  - {seq: 1, filename: KR6e0087_001.yaml, hash: 'sha256:abddf533094773620461d8a6e94207d6ee974ab8b1c5aeabf2a069836308504d'}
+  - {seq: 2, filename: KR6e0087_002.yaml, hash: 'sha256:a4461b85976a5f085ed09934fb9c28a854715320a8a5dfede941f3c3c494ae9a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0087_001.markers.yaml, hash: 'sha256:3411ba6136364f081f90ef3a221c5a345b51f4b197fa107879339189b7da9ec4'}
+  - {seq: 2, role: markers, filename: assets/KR6e0087_002.markers.yaml, hash: 'sha256:19b539f85c8ea5fa387c6f2e328d98cdd662b91fee0310b5fd286dd0d2b2802b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0087_CBETA_001-juan-start
+    span:
+    - body
+    - 0
+    - 10570
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0087_CBETA_002-juan-start
+    span:
+    - body
+    - 0
+    - 8762
+  label: 華嚴經問答下卷
+  type: juan
+  level: 1
+hash: sha256:cfe7cac6b5e9ba3adbfeb78c038e883ff17077fc46c2c92449a4f5a25ab40120
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: CBETA
