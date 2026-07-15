@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0087/v1
 canonical_location: https://kanripo.org/bkk/KR6e0087/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 華嚴經問答
   identifiers:
@@ -24,12 +24,12 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6e0087_000.yaml, hash: 'sha256:90ff2e3672e7cdfecde52cb9a00bc39a12c0b4387b578611febb542b7f8eae24'}
-  - {seq: 1, filename: KR6e0087_001.yaml, hash: 'sha256:71dfcd0dd1887e11041f0ddfce78ef94f9c61bb80b5f51fb47a6dab5ca931a23'}
-  - {seq: 2, filename: KR6e0087_002.yaml, hash: 'sha256:b8a66db940a1cbe102c9c07a810f2ac2fc1cde550b550ce0f615e18c6525b37e'}
+  - {seq: 1, filename: KR6e0087_001.yaml, hash: 'sha256:1463fd3e349f5fc8089fbbce72f27bd5c587f9d6d747fa9872615b8a0ecd6d1a'}
+  - {seq: 2, filename: KR6e0087_002.yaml, hash: 'sha256:8df80f4752affe3cf5e80adb9cd9786d97deb37d59141060011d4c69ae0e76d2'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0087_000.markers.yaml, hash: 'sha256:56d6c1243bdf194d2440d877e0de5c197f9c55b9af7241c3e43992e7ba9e1a1d'}
-  - {seq: 1, role: markers, filename: assets/KR6e0087_001.markers.yaml, hash: 'sha256:1664331d78e2487c0fd3f86a798e13cdc08b056bbfea9a0beb57b5d463527863'}
-  - {seq: 2, role: markers, filename: assets/KR6e0087_002.markers.yaml, hash: 'sha256:4919fd36ad12cf9063fc9530a4535bd29c9e6db259bde7e8b8acd771b74b92bf'}
+  - {seq: 1, role: markers, filename: assets/KR6e0087_001.markers.yaml, hash: 'sha256:f97d6c14bdcd1d4bfff2c90a40ae7fb74e2180b6fbfb59c28b6808216f650134'}
+  - {seq: 2, role: markers, filename: assets/KR6e0087_002.markers.yaml, hash: 'sha256:3b82465379a40ae2a33b15f48701adabebe6ceea3d567332f4fa8c22d08705eb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,6 +51,9 @@ table_of_contents:
   label: 華嚴經問答下卷
   type: juan
   level: 1
-hash: sha256:3739a777828a8be0b07b425e21f12881ba2610c08abca347376244daeb064cd6
+hash: sha256:8cc7aa0fe16637d1d84a92f276b0d3ac9f2a5c34d702f4704654a0613c3e30a1
 editions:
 - short: CBETA
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
